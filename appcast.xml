@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Hommni</title>
+    <link>https://github.com/marcpopovitch/hommni-releases</link>
+    <description>Mises à jour de Hommni pour Mac</description>
+    <language>fr</language>
+    <item>
+      <title>0.2.0</title>
+      <pubDate>Mon, 07 Dec 2026 23:04:42 +0000</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Réglages en page, avec la musique et la roue en haut à droite.</li>
+<li>Même musique d'arrière-plan sur Business, Cerveau et Corps.</li>
+<li>Ton compte affiche ton numéro de téléphone.</li>
+<li>Mises à jour automatiques.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.0/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="tlDmdC3BZLHtxGyKsUDcODrhT7vYxp+rl2vt6+Rt4gC6oA4+QX8RPwIYM3PAijPE7EgpWdn9OLrLYH+L7YWvBw==" length="52231643" />
+    </item>
+  </channel>
+</rss>
