@@ -6,6 +6,20 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.1</title>
+      <pubDate>Mon, 07 Dec 2026 23:22:49 +0000</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Dis à ton agent si tu es un homme ou une femme : ton personnage change aussitôt.</li>
+<li>Infobulle « Couper la musique de fond » sur le bouton son.</li>
+<li>Bouton « Rechercher les mises à jour » dans À propos.</li>
+<li>Réglages de l'agent plus rapides à afficher.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.1/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="BMXH9YL2c6QhPHBEoPRFx8W+eLE+AzdMR4M+hX+VkBLUDYQT9A45PvwZYcxAey2YS1/mDJKMZT28E7H7vaGoDg==" length="52273770" />
+    </item>
+    <item>
       <title>0.2.0</title>
       <pubDate>Mon, 07 Dec 2026 23:04:42 +0000</pubDate>
       <sparkle:version>3</sparkle:version>
