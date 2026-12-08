@@ -6,6 +6,19 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.2</title>
+      <pubDate>Tue, 08 Dec 2026 03:00:12 +0000</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>0.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Les mises à jour s'installent toutes seules.</li>
+<li>L'accueil ne t'affiche plus « hors ligne » à tort : il suit la connexion à ton compte.</li>
+<li>Dictée Flow plus rapide, même pour les longues dictées.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.2/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="O5nUutz5vyi8zN5zMbMVvMrkC/Ml0XlKCTH70+9VyHgxi+X+2o5EY/UfMBbBYAqmahc7d0r5E0iNBxnNso3FAQ==" length="52729823" />
+    </item>
+    <item>
       <title>0.2.1</title>
       <pubDate>Mon, 07 Dec 2026 23:22:49 +0000</pubDate>
       <sparkle:version>4</sparkle:version>
