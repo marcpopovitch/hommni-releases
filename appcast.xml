@@ -6,6 +6,19 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.3</title>
+      <pubDate>Tue, 08 Dec 2026 11:25:15 +0000</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.2.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Nouvel onglet « Crédits » dans les réglages : ton solde et ce que ton agent consomme.</li>
+<li>« Discuter avec Hommni » depuis une réunion : la réunion est jointe, tu écris toi-même.</li>
+<li>Flow : plus de dictée fantôme au lancement ni d'appui trop bref.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.3/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="7prKJeRfhyJkUooVVeW4MESw8fOWBejojSL8gj53/M/cR3v/t5MMG5tg7LkdPmq1HlQus0X1RAzQecO07aafAg==" length="52443445" />
+    </item>
+    <item>
       <title>0.2.2</title>
       <pubDate>Tue, 08 Dec 2026 03:00:12 +0000</pubDate>
       <sparkle:version>5</sparkle:version>
