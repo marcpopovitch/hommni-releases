@@ -6,6 +6,15 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.5</title>
+      <pubDate>Wed, 09 Dec 2026 01:07:55 +0000</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>« Hey Hommni » fonctionne aussi en Mini et Encart.</li><li>Un son confirme quand un service est relié.</li><li>Réglages du mode Flow simplifiés.</li></ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.5/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="OHpYt4gIN30yJVf1r00flKLqrOonc/hYb7zc6I4mgSzpMeukqZXEQ9dj9Cvt1kPGBgpkDPjviB9/7AvHgkMLAg==" length="52995743" />
+    </item>
+    <item>
       <title>0.2.4</title>
       <pubDate>Tue, 08 Dec 2026 11:31:03 +0000</pubDate>
       <sparkle:version>7</sparkle:version>
