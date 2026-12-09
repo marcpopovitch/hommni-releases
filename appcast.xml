@@ -6,6 +6,19 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.6</title>
+      <pubDate>Wed, 09 Dec 2026 12:35:15 +0000</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Échap ferme toujours la pilule de dictée, même quand Chrome laisse la saisie sécurisée allumée.</li>
+<li>Les noms affichés à l'écran et ton vocabulaire sont transmis à la transcription : ils sont mieux écrits.</li>
+<li>« Hey Hommni, lance une session de travail » démarre la session tout de suite.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.6/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="6pnob4IVvruhQIXDBAJgejHs+lKhIh6WOnMsv8iTtCE26QyEg7D0uTqiSnFk50Ruu6ohfySO6Ll5Qdwy5xziBg==" length="52994220" />
+    </item>
+    <item>
       <title>0.2.5</title>
       <pubDate>Wed, 09 Dec 2026 01:07:55 +0000</pubDate>
       <sparkle:version>8</sparkle:version>
