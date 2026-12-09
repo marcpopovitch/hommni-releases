@@ -6,6 +6,18 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.7</title>
+      <pubDate>Wed, 09 Dec 2026 12:47:05 +0000</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Le mode édition ne se lance plus tout seul : il faut un texte sélectionné dans un champ où l'on écrit (jamais dans un terminal).</li>
+<li>« Hommni » dicté s'écrit toujours correctement (plus « Omni » ni « Omniflow »).</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.7/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="QBNNWQRp6GFQurxUJReF1kmzqCJbTiEvXBC86W3WQN8Y6pzRk8iQ9jdPMMcdoTwkht/SWQAnwDiCTqRcNFbDDg==" length="52996294" />
+    </item>
+    <item>
       <title>0.2.6</title>
       <pubDate>Wed, 09 Dec 2026 12:35:15 +0000</pubDate>
       <sparkle:version>9</sparkle:version>
