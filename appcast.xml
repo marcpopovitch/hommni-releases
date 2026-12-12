@@ -6,6 +6,15 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.8</title>
+      <pubDate>Sat, 12 Dec 2026 04:20:37 +0000</pubDate>
+      <sparkle:version>11</sparkle:version>
+      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>La touche Fn n’ouvre plus le panneau des émojis.</li></ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.8/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="pBDIakNSU7qlJceYSaPDC48bc9rNUBLTlOEkwMhyJ+tOXM8eJJiK0I43JCHnWLkNh4myiaFyC8orG4IBrAF4CA==" length="53009545" />
+    </item>
+    <item>
       <title>0.2.7</title>
       <pubDate>Wed, 09 Dec 2026 12:47:05 +0000</pubDate>
       <sparkle:version>10</sparkle:version>
