@@ -6,6 +6,22 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.9</title>
+      <pubDate>Sat, 12 Dec 2026 06:56:24 +0000</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.2.9</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+      <description><![CDATA[<ul>
+<li>Réunions : une seule pilule d'écoute, déplaçable, avec des notes qui se déplient.</li>
+<li>Business : affichage plus rapide, chaque chiffre comparé à la période d'avant, MRR plus juste.</li>
+<li>Connexion épurée.</li>
+<li>« Hommni » et « Hommni Flow » toujours bien écrits à la dictée.</li>
+<li>Corrections diverses.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.9/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="oF2CE2hlNzqVfXrOeDkyB4nS1DpqTRBfCPiyW5mPhP0Pha8L/9hgGfv59s9xucKcjZPPCZFw6N5C1SXE/447DA==" length="74188653" />
+    </item>
+    <item>
       <title>0.2.8</title>
       <pubDate>Sat, 12 Dec 2026 04:20:37 +0000</pubDate>
       <sparkle:version>11</sparkle:version>
