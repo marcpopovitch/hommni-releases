@@ -6,6 +6,19 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.11</title>
+      <pubDate>Tue, 15 Dec 2026 15:11:47 +0000</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.2.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul>
+<li>Écoute des réunions depuis la page Réunions, avec la durée et « Arrêter » en blanc.</li>
+<li>Pages du site qui s'affichent plus vite, avec une attente animée.</li>
+<li>Le fil de l'agent s'ouvre tout de suite.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.11/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="R4xtxjae8/Clxwk3hoinpwEcCpvUewyRBTRe8RSrt/K6OEWnDdJ6pcMTT+z8GKuDjv8296PUM0RBsTmLvb9fDQ==" length="74618235" />
+    </item>
+    <item>
       <title>0.2.10</title>
       <pubDate>Sat, 12 Dec 2026 14:07:13 +0000</pubDate>
       <sparkle:version>13</sparkle:version>
