@@ -1,10 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:hommni="https://hommni.com/xml/appcast">
   <channel>
     <title>Hommni</title>
     <link>https://github.com/marcpopovitch/hommni-releases</link>
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
+    <item>
+      <title>0.2.13</title>
+      <pubDate>Tue, 15 Dec 2026 19:03:43 +0000</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.2.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:criticalUpdate></sparkle:criticalUpdate>
+      <description><![CDATA[<ul>
+<li>Les notifications se demandent par un bouton, jamais quand l'app est au premier plan.</li>
+<li>Ton agent te prévient quand il a fini, avec la raison et un lien qui s'ouvre au clic.</li>
+<li>Flow apprend les mots que tu corriges, et la pilule « Ça s'écrit » est plus fiable.</li>
+<li>Les mises à jour sont proposées par un pop-up Hommni.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.13/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="+E1oLv1/tY83Q+dU5WMoyTPPrnSUHO+hEmgUlK7qNQ8SfvTZCXt36w+H7UR22t52yjROcV38yarKE4i35pT6Dw==" length="74742435" />
+    </item>
     <item>
       <title>0.2.12</title>
       <pubDate>Tue, 15 Dec 2026 15:27:45 +0000</pubDate>
