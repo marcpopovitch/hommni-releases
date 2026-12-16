@@ -6,6 +6,17 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.14</title>
+      <pubDate>Wed, 16 Dec 2026 11:26:43 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>0.2.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[La dictée bascule plus vite sur ton Mac si la connexion coupe et que le modèle local est prêt. La traduction en anglais tient mieux compte des corrections à l’oral. Si la transformation échoue, ta sélection reste intacte et tu peux réessayer depuis l’historique.
+
+Les nouvelles tentatives d’envoi sont mieux protégées contre les doubles débits. En réunion, les corrections de dates, de montants et de destinataires sont mieux conservées.]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.14/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="9TyY4OL8kBD1NsrnTI1qansxMNavxTBMl0mO1zL7QxDr0Eh516g6Qe98akHnFUm4cHjEWMKiAs2y1+7VcjyJCg==" length="74773260" />
+    </item>
+    <item>
       <title>0.2.13</title>
       <pubDate>Tue, 15 Dec 2026 19:03:43 +0000</pubDate>
       <sparkle:version>16</sparkle:version>
