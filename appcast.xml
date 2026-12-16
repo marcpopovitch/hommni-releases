@@ -6,6 +6,15 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.16</title>
+      <pubDate>Wed, 16 Dec 2026 19:40:38 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>0.2.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>Choix des raccourcis de Flow plus clair : les touches que tu tiens s'allument en direct, et la combinaison est gardée dès que tu les lâches.</li><li>La touche Fn n'ouvre plus les émojis quand elle sert à dicter.</li><li>Dicter sans internet : la progression du téléchargement est juste, et un moteur déjà installé ne se retélécharge plus en apparence.</li></ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.16/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="C0YXn77qpjVgxz/9edv39+Cvdp9XAi50dmmv1HojyAbY0u45oiOG/p9MWW41wuAd2Ncsb/xQQUktv5KRCo3nAQ==" length="74840473" />
+    </item>
+    <item>
       <title>0.2.15</title>
       <pubDate>Wed, 16 Dec 2026 18:31:42 +0000</pubDate>
       <sparkle:version>18</sparkle:version>
