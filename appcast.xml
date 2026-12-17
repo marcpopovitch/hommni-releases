@@ -6,6 +6,16 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.17</title>
+      <pubDate>Thu, 17 Dec 2026 12:42:41 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>0.2.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <hommni:minimumBuild>20</hommni:minimumBuild>
+      <description><![CDATA[<p>Corrections et améliorations de Flow.</p>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.17/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="cDLV9ViZo9whekDG5+PBN0T0mjLfqH3p6Vv468AHsWoXRPCUPH4D9HBZvR+2kttEKy0MmV9skVlkeq8FLR7VCA==" length="74847037" />
+    </item>
+    <item>
       <title>0.2.16</title>
       <pubDate>Wed, 16 Dec 2026 19:40:38 +0000</pubDate>
       <sparkle:version>19</sparkle:version>
