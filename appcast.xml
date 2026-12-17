@@ -6,6 +6,19 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.18</title>
+      <pubDate>Thu, 17 Dec 2026 15:49:15 +0000</pubDate>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>0.2.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <hommni:minimumBuild>20</hommni:minimumBuild>
+      <description><![CDATA[<ul>
+<li>Dictée : quand ton casque Bluetooth est le micro par défaut, Hommni prend le micro du Mac pour démarrer tout de suite.</li>
+<li>Les mises à jour s'installent seules dès qu'elles sont prêtes.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.18/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="4Zr/xAQ+85aMPL6oG6qx+ri2uaEabpmBHYJ6sF3nPRBwSpc7aJ3npn0WFnFzy0LLs25jFyERKIPx+FO8ROEnBQ==" length="74849073" />
+    </item>
+    <item>
       <title>0.2.17</title>
       <pubDate>Thu, 17 Dec 2026 12:42:41 +0000</pubDate>
       <sparkle:version>20</sparkle:version>
