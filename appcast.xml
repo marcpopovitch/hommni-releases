@@ -6,6 +6,18 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.19</title>
+      <pubDate>Fri, 18 Dec 2026 16:35:47 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>0.2.19</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <hommni:minimumBuild>20</hommni:minimumBuild>
+      <description><![CDATA[Dans Flow, sélectionne un texte et demande à Hommni de le compléter avec des sources web, tes notes ou les conversations Claude et ChatGPT auxquelles tu lui as donné accès.
+
+Tu peux reprendre la dictée pendant la recherche. Si tu as changé de sélection, retrouve le résultat dans l’historique de Flow.]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.19/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="hKQzGE8VkSOuKHc0wIJ29aCqc+q+eqGi8wxEZPsn0tFURt23b2YhTflGID9f0fWaQZ8a4s018vbn5Ex7de9tAA==" length="78609432" />
+    </item>
+    <item>
       <title>0.2.18</title>
       <pubDate>Thu, 17 Dec 2026 15:49:15 +0000</pubDate>
       <sparkle:version>21</sparkle:version>
