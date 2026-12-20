@@ -12,7 +12,7 @@
       <sparkle:shortVersionString>0.2.20</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <hommni:minimumBuild>20</hommni:minimumBuild>
-      <description><![CDATA[Cette mise à jour ouvre les nouvelles adresses de Réglages, Cerveau et Réunions et rétablit la session web quand elle expire.]]></description>
+      <description><![CDATA[<p>Hommni Flow peut rechercher sur le web et dans ta mémoire quand tu dictes une modification, préparer un e-mail et joindre jusqu’à trois images. Tu peux saisir un code de vérification dans la pilule, puis reprendre ta demande.</p><p>Le collage enrichi conserve mieux les photos et pièces jointes. Flow affiche les erreurs du serveur et évite de coller ta consigne à la place du texte.</p><p>Les pages Réglages, Cerveau et Réunions s’ouvrent à leurs nouvelles adresses. L’application rétablit la session web quand elle expire.</p>]]></description>
       <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.20/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="dm0UMIV9nVy4D4TU6GUSV2vMlm2jo8kGddv9Q/GmmrQXnZNLot25YobfsdIJqyT7/BEsCGoQQ5an1pcXfpeSBg==" length="78747615" />
     </item>
     <item>
