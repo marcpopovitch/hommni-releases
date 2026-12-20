@@ -6,6 +6,16 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.20</title>
+      <pubDate>Sun, 20 Dec 2026 12:16:18 +0000</pubDate>
+      <sparkle:version>23</sparkle:version>
+      <sparkle:shortVersionString>0.2.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <hommni:minimumBuild>20</hommni:minimumBuild>
+      <description><![CDATA[Cette mise à jour ouvre les nouvelles adresses de Réglages, Cerveau et Réunions et rétablit la session web quand elle expire.]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.20/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="dm0UMIV9nVy4D4TU6GUSV2vMlm2jo8kGddv9Q/GmmrQXnZNLot25YobfsdIJqyT7/BEsCGoQQ5an1pcXfpeSBg==" length="78747615" />
+    </item>
+    <item>
       <title>0.2.19</title>
       <pubDate>Fri, 18 Dec 2026 16:35:47 +0000</pubDate>
       <sparkle:version>22</sparkle:version>
