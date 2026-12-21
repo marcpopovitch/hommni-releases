@@ -6,6 +6,21 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.21</title>
+      <pubDate>Mon, 21 Dec 2026 11:05:02 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>0.2.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <hommni:minimumBuild>20</hommni:minimumBuild>
+      <description><![CDATA[<ul>
+<li>Nouvelle icône de Flow : une onde de voix à cinq barres.</li>
+<li>La planète de l'écran Business reprend le style de l'accueil.</li>
+<li>Écran Business : « pas de données » quand il n'y a pas de période d'avant.</li>
+<li>Panneau de la barre des menus plus économe quand il est fermé.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.21/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="i4Bklxbo0Qu7BbjYlpUyUAeCGVlv0XsPUhOhOZewTl8mGQ+ixHA/oeU1hNI2AgwgKe9m9mM6UCBy8wOL0fMzDw==" length="78808601" />
+    </item>
+    <item>
       <title>0.2.20</title>
       <pubDate>Sun, 20 Dec 2026 12:16:18 +0000</pubDate>
       <sparkle:version>23</sparkle:version>
