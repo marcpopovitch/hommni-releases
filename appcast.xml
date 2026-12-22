@@ -6,6 +6,21 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.22</title>
+      <pubDate>Tue, 22 Dec 2026 22:48:09 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>0.2.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <hommni:minimumBuild>20</hommni:minimumBuild>
+      <description><![CDATA[<ul>
+<li>Flow ne plante plus avec certains micros (USB, carte son).</li>
+<li>Réunion quittée : un compte à rebours, puis l'écoute s'arrête seule.</li>
+<li>Le nom de la réunion est repris de l'agenda quand il n'y a aucun doute.</li>
+<li>Pilule d'écoute : ombre plus douce.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.22/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="DEMkpnCV3g8TE+2dbjAJp07shVTHbUvwIwTRfOls7HiercJBj5zAm3tbIGO9jANnQBUg1Y8BebvZKTni4V5DBQ==" length="78806151" />
+    </item>
+    <item>
       <title>0.2.21</title>
       <pubDate>Mon, 21 Dec 2026 11:05:02 +0000</pubDate>
       <sparkle:version>24</sparkle:version>
