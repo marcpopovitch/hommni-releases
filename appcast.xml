@@ -6,6 +6,19 @@
     <description>Mises à jour de Hommni pour Mac</description>
     <language>fr</language>
     <item>
+      <title>0.2.24</title>
+      <pubDate>Mon, 28 Dec 2026 15:53:58 +0000</pubDate>
+      <sparkle:version>27</sparkle:version>
+      <sparkle:shortVersionString>0.2.24</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <hommni:minimumBuild>20</hommni:minimumBuild>
+      <description><![CDATA[<ul>
+<li>Dicte directement à ton agent : un bouton micro dans la page Agent. Tes mots s'envolent d'un tas de grains pendant que tu parles, puis le texte arrive dans le champ. Tu relis, tu envoies.</li>
+<li>Le champ de la page Agent est maintenant noir.</li>
+</ul>]]></description>
+      <enclosure url="https://github.com/marcpopovitch/hommni-releases/releases/download/v0.2.24/Hommni.dmg" type="application/octet-stream" sparkle:edSignature="aUKte5OeDwMyUzNmDG+PjrdyVhrC0uVXo6wP0HLU0aakYX5YwZy1XtIJe5dH23jXx171Eb/0oJQMPaxu96Z2Cw==" length="78933545" />
+    </item>
+    <item>
       <title>0.2.23</title>
       <pubDate>Sat, 26 Dec 2026 00:55:12 +0000</pubDate>
       <sparkle:version>26</sparkle:version>
